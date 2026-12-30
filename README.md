@@ -1,3 +1,5 @@
+> This project is no longer maintained. I’m keeping it around for reference and for anyone still using it. Thanks to everyone who contributed over the years! ❤️
+
 ## JSBadgeView
 
 [![CI Status](http://img.shields.io/travis/JaviSoto/JSBadgeView.svg?style=flat)](https://travis-ci.org/JaviSoto/JSBadgeView)
